@@ -34,7 +34,8 @@ module.exports = {
   plugins: [
     new copyPlugin({
       patterns: [
-        { from: './public', to: './' }
+        { from: './public', to: './' },
+        { from: './manifest.json', to: './' }
       ]
     })
   ]
